@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
-  title:        "D flip flop"      # Project title
-  author:       "Ostrowski"      # Your name
+  title:        "dflipflop"      # Project title
+  author:       "ostrowski"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Behavioral description of d flip flop" # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
